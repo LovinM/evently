@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+  --primary-color: #6a5acd;     /* Soft purple brand tone */
+  --secondary-color: #ffb84d;   /* Accent gold */
+  --bg-gradient: linear-gradient(135deg, #f8f9ff, #eef2ff);
+}
+
+html, body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--bg-gradient);
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  border: none;
+}
+.btn-primary:hover {
+  background-color: #5a4ac9;
+}
+.btn-outline-primary {
+  color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+.btn-outline-primary:hover {
+  background-color: var(--primary-color);
+  color: #fff;
+}
+
+.navbar {
+  background: #fff !important;
+}
+.nav-link {
+  color: #333 !important;
+  font-weight: 500;
+}
+.nav-link:hover {
+  color: var(--primary-color) !important;
+}
+
+.card {
+  border-radius: 1rem;
+  transition: all 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+footer {
+  background: var(--primary-color) !important;
+}
+footer p {
+  color: #fff !important;
+}
+/* Purple Theme - Global Styles */
+:root {
+  --purple-primary: #6f42c1;
+  --purple-light: #8b5cf6;
+  --purple-dark: #5a3a9e;
+  --purple-lighter: #e9d5ff;
+}
+
+/* Override Bootstrap primary color to purple */
+.btn-primary {
+  background-color: var(--purple-primary) !important;
+  border-color: var(--purple-primary) !important;
+}
+
+.btn-primary:hover {
+  background-color: var(--purple-dark) !important;
+  border-color: var(--purple-dark) !important;
+}
+
+.btn-outline-primary {
+  color: var(--purple-primary) !important;
+  border-color: var(--purple-primary) !important;
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--purple-primary) !important;
+  color: white !important;
+}
+
+.badge.bg-primary {
+  background-color: var(--purple-primary) !important;
+}
+
+.text-primary {
+  color: var(--purple-primary) !important;
+}
+
+/* Link colors */
+a {
+  color: var(--purple-primary);
+}
+
+a:hover {
+  color: var(--purple-dark);
+}
+
+/* Loading spinner */
+.spinner-border {
+  color: var(--purple-primary) !important;
+}
+
+/* Form focus states */
+.form-control:focus {
+  border-color: var(--purple-light);
+  box-shadow: 0 0 0 0.2rem rgba(111, 66, 193, 0.25);
+}
+
+.form-select:focus {
+  border-color: var(--purple-light);
+  box-shadow: 0 0 0 0.2rem rgba(111, 66, 193, 0.25);
+}

@@ -1,0 +1,47 @@
+export const events = [
+  {
+    id: 1,
+    title: "Talanta Fest",
+    date: "17 May 2025",
+    location: "Uhuru Gardens, Nairobi",
+    category: "Festival",
+    image: "https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?auto=format&fit=crop&w=800&q=80",
+    price: "500",
+    about: "Talanta Fest celebrates Kenyan creativity with live music, local talent showcases, food stalls, and cultural performances.",
+    participants: [
+      "https://randomuser.me/api/portraits/men/32.jpg",
+      "https://randomuser.me/api/portraits/women/44.jpg",
+      "https://randomuser.me/api/portraits/men/12.jpg",
+    ],
+  },
+  {
+    id: 2,
+    title: "Nairobi Auto Show",
+    date: "28 Nov 2025",
+    location: "KICC, Nairobi",
+    category: "Car Show",
+    image: "https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=800&q=80",
+    price: "1000",
+    about: "Showcasing the latest car models, custom builds, and automotive tech with interactive displays and live demos.",
+    participants: [
+      "https://randomuser.me/api/portraits/men/22.jpg",
+      "https://randomuser.me/api/portraits/women/12.jpg",
+      "https://randomuser.me/api/portraits/men/50.jpg",
+    ],
+  },
+  {
+    id: 3,
+    title: "Wine Tasting Experience",
+    date: "22 Nov 2025",
+    location: "Two Grapes, Tigoni",
+    category: "Wine Tasting",
+    image: "https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=800&q=80",
+    price: "1500",
+    about: "Enjoy a curated selection of premium wines paired with artisanal snacks in a cozy lounge atmosphere.",
+    participants: [
+      "https://randomuser.me/api/portraits/women/22.jpg",
+      "https://randomuser.me/api/portraits/men/41.jpg",
+      "https://randomuser.me/api/portraits/women/36.jpg",
+    ],
+  },
+];
